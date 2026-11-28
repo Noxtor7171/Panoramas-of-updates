@@ -76,3 +76,8 @@ Vibrant Visuals (Bedrock Port)
 The latest published versions are kept under `versions/<version>/` with their
 original filenames: all seven `1.8` builds and all seven `1.8.1` builds, each
 with its changelog in [CHANGELOG.md](CHANGELOG.md).
+
+## Downloads (Releases)
+
+Every version listed above is also published as a GitHub Release with the
+resource-pack zip attached. Open the **Releases** tab to download it.
