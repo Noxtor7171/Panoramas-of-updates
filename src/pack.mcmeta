@@ -1,8 +1,10 @@
 {
   "pack": {
-    "pack_format": 69,
-    "min_format": [69, 0],
-    "max_format": [69, 0],
-    "description": "§cby §6Noxtor7171\n§8Bedrock Port §6- §51.21.9-1.21.10"
-  }
+    "pack_format": 63,
+     "description": "§cby §6Noxtor7171\n§8Bedrock Port §6- §51.21.6-1.21.8",
+    "supported_formats": {
+            "min_inclusive": 63,
+            "max_inclusive": 64
+        }
+    }
 }
