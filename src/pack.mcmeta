@@ -1,7 +1,7 @@
 {
   "pack": {
     "pack_format": 63,
-    "description": "Background for 1.21.6 Complementary Shaders - Reimagined",
+    "description": "Background for 1.21.6 BSL Shaders",
     "supported_formats": {
             "min_inclusive": 63,
             "max_inclusive": 63
