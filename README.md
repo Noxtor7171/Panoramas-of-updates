@@ -81,3 +81,14 @@ with its changelog in [CHANGELOG.md](CHANGELOG.md).
 
 Every version listed above is also published as a GitHub Release with the
 resource-pack zip attached. Open the **Releases** tab to download it.
+
+## Source tree
+
+`main` holds the newest family (`1.8.1`), with one commit and one tag per
+version. Older families live in branches named `family/<version>` (for example
+`family/1.8`, `family/0.9.5`). Each version's unpacked, editable resource pack
+is in `src/` at its tagged commit; zips remain downloadable from Releases.
+
+`LICENSE` covers this repository's source and build script. Bundled panorama
+images derived from Minecraft or shader packs remain the property of their
+owners. Run `sh build.sh <name>` to rebuild a zip from `src/`.
