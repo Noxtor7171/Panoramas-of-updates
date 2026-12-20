@@ -1,7 +1,7 @@
 # Panoramas of updates🌅
 
 ### 📻Noticed board ###
-26.4.1 (Deep Freeze) is available (Bedrock port too)!!! Have fun:3
+26.3 (Wilderness Bound) is available (Bedrock port too)!!! Have fun:3
 
 <img align="right" src="icon.png" alt="Panoramas of updates🌅" title="Panoramas of updates🌅" height="72" />
 
