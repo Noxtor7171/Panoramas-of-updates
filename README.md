@@ -1,4 +1,8 @@
 # Panoramas of updates🌅
+
+### 📻Noticed board ###
+26.4.1 (Deep Freeze) is available (Bedrock port too)!!! Have fun:3
+
 <img align="right" src="icon.png" alt="Panoramas of updates🌅" title="Panoramas of updates🌅" height="72" />
 
 Here you can find backgrounds for 1.13🌊- 1.21🎯 (1.20+ for now, but I'm planing make for lower versions). In these backgrounds, I use resource pack [Bare Bones](https://modrinth.com/resourcepack/bare-bones), [Complementary Shaders - Reimagined](https://modrinth.com/shader/complementary-reimagined), [BSL Shaders](https://modrinth.com/shader/bsl-shaders) and [Visual Vibrance](https://modrinth.com/shader/visual-vibrance) with custom settings. Maybe, I'll add panoramas with other shaders (for example, [MakeUp - Ultra Fast](https://modrinth.com/shader/makeup-ultra-fast-shaders) and [Rethinking Voxels](https://modrinth.com/shader/rethinking-voxels)), but I don't promise. 
